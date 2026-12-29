@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f8fafe"/><stop offset="100%" stop-color="#eaf0fa"/></linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="300" r="185" fill="#fff" stroke="#dfe8f5" stroke-width="2"/>
+  <ellipse cx="300" cy="440" rx="135" ry="15" fill="#cfdbee"/>
+  <rect x="172" y="196" width="256" height="64" rx="32" fill="#102448" stroke="#e4b756" stroke-width="4"/>
+  <rect x="184" y="256" width="232" height="62" rx="31" fill="#1d4487" stroke="#f0cd7e" stroke-width="3"/>
+  <rect x="196" y="314" width="208" height="60" rx="30" fill="#d8a94e" stroke="#102448" stroke-width="3"/>
+  <text x="300" y="352" text-anchor="middle" font-family="system-ui,Arial" font-weight="800" font-size="20" letter-spacing="3" fill="#102448">PRO FIT</text>
+</svg>

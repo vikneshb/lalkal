@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f8fafe"/><stop offset="100%" stop-color="#eaf0fa"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f3d284"/><stop offset="100%" stop-color="#c38e27"/></linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="300" r="185" fill="#fff" stroke="#dfe8f5" stroke-width="2"/>
+  <ellipse cx="300" cy="458" rx="112" ry="14" fill="#cfdbee"/>
+  <rect x="234" y="128" width="132" height="36" rx="10" fill="url(#gold)"/>
+  <rect x="204" y="164" width="192" height="282" rx="24" fill="#10254b"/>
+  <rect x="220" y="216" width="160" height="178" rx="14" fill="#fcf5e3" stroke="#d4a13c" stroke-width="3"/>
+  <ellipse cx="278" cy="292" rx="24" ry="15" fill="#183a76" transform="rotate(-25 278 292)"/>
+  <ellipse cx="322" cy="316" rx="24" ry="15" fill="#d4a13c" transform="rotate(20 322 316)"/>
+  <text x="300" y="370" text-anchor="middle" font-family="system-ui,Arial" font-weight="800" font-size="16" letter-spacing="2" fill="#10254b">HERB TABS</text>
+</svg>
